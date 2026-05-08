@@ -1,0 +1,20 @@
+{
+  "name": "SI Presensi",
+  "short_name": "Sipresensi",
+  "start_url": "/smpm24sambeng/",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4CAF50",
+  "icons": [
+    {
+      "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeAr8G8B5i6X4CmKmnjdpX2yhaKcrraseERQ&s",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeAr8G8B5i6X4CmKmnjdpX2yhaKcrraseERQ&s",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
